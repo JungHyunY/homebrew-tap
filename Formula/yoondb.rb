@@ -1,25 +1,25 @@
 class Yoondb < Formula
   desc "Single-file embedded Rust knowledge graph DBMS & deterministic context compiler"
   homepage "https://github.com/JungHyunY/yoondb"
-  version "0.5.0"
+  version "0.6.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/JungHyunY/yoondb/releases/download/v0.5.0/yoondb-v0.5.0-macos-aarch64.tar.gz"
-      sha256 "700508ef0c0d4fb3530e13b6fbc477a42203dfc988633b967a425e3e1ef269f4"
+      url "https://github.com/JungHyunY/yoondb/releases/download/v0.6.0/yoondb-v0.6.0-macos-aarch64.tar.gz"
+      sha256 "03fed476097f8f7260ac3b50cc2e474947beebbafa611c157cd6cbf525b0f2b8"
     end
 
     on_intel do
-      url "https://github.com/JungHyunY/yoondb/releases/download/v0.5.0/yoondb-v0.5.0-macos-x86_64.tar.gz"
-      sha256 "64bcb8080516e4c8e05c5b10bee60cb43eb2ad03e7a2c43180b674ff4a469396"
+      url "https://github.com/JungHyunY/yoondb/releases/download/v0.6.0/yoondb-v0.6.0-macos-x86_64.tar.gz"
+      sha256 "c9bd948a4e0f70dfb5b7dc112aedc910d21bf21385ad7049b4947cdc026d90ce"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/JungHyunY/yoondb/releases/download/v0.5.0/yoondb-v0.5.0-linux-x86_64-gnu.tar.gz"
-      sha256 "f24bcb852e03952276a93d5b68ef77fa8c2329725657d0e5ffabe3befa36ccdf"
+      url "https://github.com/JungHyunY/yoondb/releases/download/v0.6.0/yoondb-v0.6.0-linux-x86_64-gnu.tar.gz"
+      sha256 "0859f54bd97ea4689e99d6f1ef0c0f11d4538bd9f1f9c168f0810ee66f8f28f1"
     end
   end
 
